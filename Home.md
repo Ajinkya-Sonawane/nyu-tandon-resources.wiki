@@ -6,6 +6,7 @@
 
 1. [**Books**](https://github.com/Ajinkya-Sonawane/nyu-tanon-resources/tree/main/books)
 1. [**Syllabus**](https://github.com/Ajinkya-Sonawane/nyu-tanon-resources/tree/main/syllabus)
+1. [**Slides**](https://github.com/Ajinkya-Sonawane/nyu-tandon-resources/tree/main/slides)
 
 Many more resources incoming...
 
