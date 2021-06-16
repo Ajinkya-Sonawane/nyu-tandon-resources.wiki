@@ -9,6 +9,6 @@
 
 Many more resources incoming...
 
-To contribute to this repository, read [this](https://github.com/Ajinkya-Sonawane/nyu-tanon-resources/blob/main/Contributing.md)
+To contribute to this repository, read [this](https://github.com/Ajinkya-Sonawane/nyu-tanon-resources/blob/main/contributing.md)
 
 
